@@ -1,37 +1,9 @@
-
 #include <iostream>
 using namespace std;
 
-class Animal {
-public:
-    virtual void sound() {
-        cout << "Animal sound" << endl;
-    }
-};
-
-class Dog : public Animal {
-public:
-    void sound() override {
-        cout << "Bark!" << endl;
-    }
-};
-
-class Cat : public Animal {
-public:
-    void sound() override {
-        cout << "Meow!" << endl;
-    }
-};
+int myFunction(int x) { return 5 + x; }
 
 int main() {
-    Dog d;
-    Cat c;
-
-    Animal* ptr;
-
-    ptr = &d;
-    ptr->sound();
-
-    ptr = &c;
-    ptr->sound();
+  cout << myFunction(3);
+  return 0;
 }
